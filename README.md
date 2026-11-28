@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Full-Stack Developer | Java + Spring Boot + Angular | Generative AI & RAG Builder</b><br>
-  Software Engineer Intern at Expeditors International. I build full-stack apps and AI-powered tools that solve real problems.
+  Software Engineer Intern at Expeditors International (until Dec 2026) and open to full-time roles. I build full-stack apps and AI-powered tools that solve real problems.
 </p>
 
 <p align="center">
@@ -16,7 +16,7 @@
 
 ## 🚀 What I am up to
 
-- 🏢 Working as a Software Engineer Intern (Management Trainee) at **Expeditors International** with Angular, Spring Boot and PostgreSQL
+- 🏢 Software Engineer Intern (Management Trainee) at **Expeditors International** with Angular, Spring Boot and PostgreSQL. My internship ends in December 2026, and I'm looking for my next full-time role
 - 🚚 Built **LogiCore**, a full-stack freight and logistics system (Spring Boot API + Angular 20 web app) with role-based access, customs and receiving-hold rules, and an audit log
 - 🤖 Building AI apps with RAG, LangChain, FAISS and the Gemini API
 - 🎙️ Built **ShipTalk MCP**, a voice-first shipment concierge for the Amazon Developer Hackathon
@@ -39,7 +39,7 @@
 
 | Role | Where | Period |
 |---|---|---|
-| Software Engineer Intern (Management Trainee) | Expeditors International, Chennai | Jun 2025 to Present |
+| Software Engineer Intern (Management Trainee) | Expeditors International, Chennai | Jun 2025 to Dec 2026 |
 | AI & ML Intern | NoviTech R&D Pvt. Ltd (Remote) | Mar 2024 to Jun 2024 |
 
 🎓 **MCA (DSA & AI)**, Arcot Sri Mahalakshmi Women's College (Thiruvalluvar University), 2026 to 2028 (pursuing)
